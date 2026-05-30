@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CarRent\\CarRent.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
